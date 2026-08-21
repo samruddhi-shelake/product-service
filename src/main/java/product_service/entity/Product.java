@@ -13,15 +13,20 @@ public class Product {
     private Long id;
 
     private String name;
+
     private String description;
-    private Double price;
-    private Integer quantity;
+
+    private double price;
+
+    private int quantity;
+
     private String category;
 
     public Product() {
     }
 
-    public Product(String name, String description, Double price, Integer quantity, String category) {
+    public Product(Long id, String name, String description, double price, int quantity, String category) {
+        this.id = id;
         this.name = name;
         this.description = description;
         this.price = price;
@@ -53,19 +58,19 @@ public class Product {
         this.description = description;
     }
 
-    public Double getPrice() {
+    public double getPrice() {
         return price;
     }
 
-    public void setPrice(Double price) {
+    public void setPrice(double price) {
         this.price = price;
     }
 
-    public Integer getQuantity() {
+    public int getQuantity() {
         return quantity;
     }
 
-    public void setQuantity(Integer quantity) {
+    public void setQuantity(int quantity) {
         this.quantity = quantity;
     }
 
